@@ -2,7 +2,7 @@
 
 **A custom crosshair for Counter-Strike 1.6.** Real length, gap, thickness, outline and dot controls that the game itself doesn't have, for both Steam and non-Steam CS 1.6.
 
-![Crosshair Editor for Counter-Strike 1.6, showing a red crosshair on Dust](docs/editor.png)
+![Crosshair Editor for Counter-Strike 1.6, showing a red crosshair on Dust](docs/cs16-crosshair-editor.png)
 
 ### [Download for Windows](https://github.com/Goofyedits/crosshair-editor/releases/latest)
 
@@ -45,8 +45,6 @@ Every step of 0.1 is exactly **one pixel** on your screen. Drag the slider, pres
 
 ### Draw your own
 Pick **Custom** and draw your crosshair on a 25 x 25 grid. Left click draws and right click erases. **Mirror** copies what you draw to the other sides. Gap and thickness work on your drawing too.
-
-![Drawing a custom CS 1.6 crosshair on the grid](docs/draw.png)
 
 ### See it before you play
 The preview shows your crosshair on Dust, Aztec, Office or Assault, using the textures from your own copy of CS 1.6. A close-up in the corner shows every pixel.
